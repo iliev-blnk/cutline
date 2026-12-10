@@ -1053,9 +1053,9 @@
    "home": "70691",
    "away": "2609356",
    "kickoff": "2026-12-08T17:45:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 4,
+   "ag": 2
   },
   {
    "id": "2049651",
@@ -1063,9 +1063,9 @@
    "home": "52319",
    "away": "52749",
    "kickoff": "2026-12-08T17:45:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 3,
+   "ag": 2
   },
   {
    "id": "2049643",
@@ -1073,9 +1073,9 @@
    "home": "50037",
    "away": "52498",
    "kickoff": "2026-12-08T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 3,
+   "ag": 5
   },
   {
    "id": "2049644",
@@ -1083,9 +1083,9 @@
    "home": "50080",
    "away": "52919",
    "kickoff": "2026-12-08T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 2,
+   "ag": 1
   },
   {
    "id": "2049645",
@@ -1093,9 +1093,9 @@
    "home": "50137",
    "away": "50149",
    "kickoff": "2026-12-08T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 0,
+   "ag": 0
   },
   {
    "id": "2049646",
@@ -1103,9 +1103,9 @@
    "home": "52683",
    "away": "52747",
    "kickoff": "2026-12-08T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 1,
+   "ag": 1
   },
   {
    "id": "2049647",
@@ -1113,9 +1113,9 @@
    "home": "52682",
    "away": "2603790",
    "kickoff": "2026-12-08T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 1,
+   "ag": 1
   },
   {
    "id": "2049648",
@@ -1123,9 +1123,9 @@
    "home": "50136",
    "away": "50043",
    "kickoff": "2026-12-08T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 2,
+   "ag": 1
   },
   {
    "id": "2049650",
@@ -1133,9 +1133,9 @@
    "home": "50129",
    "away": "50067",
    "kickoff": "2026-12-08T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 3,
+   "ag": 3
   },
   {
    "id": "2049655",
@@ -1143,9 +1143,9 @@
    "home": "52265",
    "away": "79946",
    "kickoff": "2026-12-09T17:45:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 0,
+   "ag": 0
   },
   {
    "id": "2049657",
@@ -1153,9 +1153,9 @@
    "home": "52797",
    "away": "52707",
    "kickoff": "2026-12-09T17:45:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 0,
+   "ag": 3
   },
   {
    "id": "2049652",
@@ -1163,9 +1163,9 @@
    "home": "7889",
    "away": "50064",
    "kickoff": "2026-12-09T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 1,
+   "ag": 2
   },
   {
    "id": "2049653",
@@ -1173,9 +1173,9 @@
    "home": "52280",
    "away": "50051",
    "kickoff": "2026-12-09T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 2,
+   "ag": 4
   },
   {
    "id": "2049654",
@@ -1183,9 +1183,9 @@
    "home": "52758",
    "away": "50138",
    "kickoff": "2026-12-09T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 2,
+   "ag": 1
   },
   {
    "id": "2049656",
@@ -1193,9 +1193,9 @@
    "home": "50062",
    "away": "50124",
    "kickoff": "2026-12-09T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 1,
+   "ag": 1
   },
   {
    "id": "2049658",
@@ -1203,9 +1203,9 @@
    "home": "50107",
    "away": "75797",
    "kickoff": "2026-12-09T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 0,
+   "ag": 1
   },
   {
    "id": "2049659",
@@ -1213,9 +1213,9 @@
    "home": "63405",
    "away": "52692",
    "kickoff": "2026-12-09T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 2,
+   "ag": 2
   },
   {
    "id": "2049660",
@@ -1223,9 +1223,9 @@
    "home": "52277",
    "away": "59333",
    "kickoff": "2026-12-09T20:00:00Z",
-   "status": "UPCOMING",
-   "hg": null,
-   "ag": null
+   "status": "FINISHED",
+   "hg": 4,
+   "ag": 0
   },
   {
    "id": "2049666",
